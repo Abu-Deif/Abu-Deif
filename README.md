@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hello, I'm Mohamed Abu Deif Ahmed
 
-<!--
-**Abu-Deif/Abu-Deif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cybersecurity Student | SOC Analyst | Bug Bounty Hunter
 
-Here are some ideas to get you started:
+I am a final-year Cybersecurity student at the **Arab Open University (AOU)**, focused on defending digital infrastructures and building secure software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Featured Projects
+*   **Keystroke Dynamics Auth System:** My graduation project focusing on behavioral biometrics (Dwell & Flight Time).
+*   **Secure Fintech Solutions:** Developing a web application for university services and integrated payment processing.
+
+---
+
+### Cybersecurity Expertise
+*   **SOC & Threat Intelligence:** Specialist in network forensics and malware behavioral analysis.
+*   **Bug Bounty Research:** Active on platforms like HackerOne (alias: **xssniper**) and Bugcrowd, focusing on reconnaissance and asset discovery.
+*   **Certifications:** Wireshark Certified in Packet and Malware Traffic Analysis.
+
+---
+
+### Connect with Me
+*   **LinkedIn:** [Mohamed Abu Deif](https://www.linkedin.com/in/mohamed-abu-deif-44843a27b)
+*   **Email:** [muhammed.abudeif@gmail.com](mailto:muhammed.abudeif@gmail.com)
